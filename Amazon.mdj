@@ -1,0 +1,2624 @@
+{
+ "_type": "Project",
+ "_id": "AMZN00000001",
+ "name": "Amazon",
+ "ownedElements": [
+  {
+   "_type": "UMLModel",
+   "_id": "AMZN00000002",
+   "_parent": {
+    "$ref": "AMZN00000001"
+   },
+   "name": "Amazon",
+   "ownedElements": [
+    {
+     "_type": "UMLClassDiagram",
+     "_id": "AMZN00000003",
+     "_parent": {
+      "$ref": "AMZN00000002"
+     },
+     "name": "Main",
+     "defaultDiagram": true,
+     "ownedViews": [
+      {
+       "_type": "UMLClassView",
+       "_id": "AMZN00000011",
+       "_parent": {
+        "$ref": "AMZN00000003"
+       },
+       "model": {
+        "$ref": "AMZN00000004"
+       },
+       "subViews": [
+        {
+         "_type": "UMLNameCompartmentView",
+         "_id": "AMZN00000012",
+         "_parent": {
+          "$ref": "AMZN00000011"
+         },
+         "model": {
+          "$ref": "AMZN00000004"
+         },
+         "subViews": [
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000013",
+           "_parent": {
+            "$ref": "AMZN00000012"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000014",
+           "_parent": {
+            "$ref": "AMZN00000012"
+           },
+           "visible": true,
+           "font": "Arial;13;1",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": "Carrito"
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000015",
+           "_parent": {
+            "$ref": "AMZN00000012"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000016",
+           "_parent": {
+            "$ref": "AMZN00000012"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0",
+         "stereotypeLabel": {
+          "$ref": "AMZN00000013"
+         },
+         "nameLabel": {
+          "$ref": "AMZN00000014"
+         },
+         "namespaceLabel": {
+          "$ref": "AMZN00000015"
+         },
+         "propertyLabel": {
+          "$ref": "AMZN00000016"
+         }
+        },
+        {
+         "_type": "UMLAttributeCompartmentView",
+         "_id": "AMZN00000017",
+         "_parent": {
+          "$ref": "AMZN00000011"
+         },
+         "model": {
+          "$ref": "AMZN00000004"
+         },
+         "subViews": [
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000018",
+           "_parent": {
+            "$ref": "AMZN00000017"
+           },
+           "model": {
+            "$ref": "AMZN00000005"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 180,
+           "height": 13,
+           "text": "-id: int",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000019",
+           "_parent": {
+            "$ref": "AMZN00000017"
+           },
+           "model": {
+            "$ref": "AMZN00000006"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 180,
+           "height": 13,
+           "text": "-nombre: String",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000020",
+           "_parent": {
+            "$ref": "AMZN00000017"
+           },
+           "model": {
+            "$ref": "AMZN00000007"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 180,
+           "height": 13,
+           "text": "-precio: double",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000021",
+           "_parent": {
+            "$ref": "AMZN00000017"
+           },
+           "model": {
+            "$ref": "AMZN00000008"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 180,
+           "height": 13,
+           "text": "-lugar: String",
+           "horizontalAlignment": 0
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLOperationCompartmentView",
+         "_id": "AMZN00000022",
+         "_parent": {
+          "$ref": "AMZN00000011"
+         },
+         "model": {
+          "$ref": "AMZN00000004"
+         },
+         "subViews": [
+          {
+           "_type": "UMLOperationView",
+           "_id": "AMZN00000023",
+           "_parent": {
+            "$ref": "AMZN00000022"
+           },
+           "model": {
+            "$ref": "AMZN00000009"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 180,
+           "height": 13,
+           "text": "+almacenar(): void",
+           "horizontalAlignment": 0
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLReceptionCompartmentView",
+         "_id": "AMZN00000024",
+         "_parent": {
+          "$ref": "AMZN00000011"
+         },
+         "model": {
+          "$ref": "AMZN00000004"
+         },
+         "subViews": [],
+         "visible": false,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLTemplateParameterCompartmentView",
+         "_id": "AMZN00000025",
+         "_parent": {
+          "$ref": "AMZN00000011"
+         },
+         "model": {
+          "$ref": "AMZN00000004"
+         },
+         "subViews": [],
+         "visible": false,
+         "font": "Arial;13;0"
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 40,
+       "top": 60,
+       "width": 190,
+       "height": 130,
+       "nameCompartment": {
+        "$ref": "AMZN00000012"
+       },
+       "attributeCompartment": {
+        "$ref": "AMZN00000017"
+       },
+       "operationCompartment": {
+        "$ref": "AMZN00000022"
+       },
+       "receptionCompartment": {
+        "$ref": "AMZN00000024"
+       },
+       "templateParameterCompartment": {
+        "$ref": "AMZN00000025"
+       }
+      },
+      {
+       "_type": "UMLClassView",
+       "_id": "AMZN00000033",
+       "_parent": {
+        "$ref": "AMZN00000003"
+       },
+       "model": {
+        "$ref": "AMZN00000026"
+       },
+       "subViews": [
+        {
+         "_type": "UMLNameCompartmentView",
+         "_id": "AMZN00000034",
+         "_parent": {
+          "$ref": "AMZN00000033"
+         },
+         "model": {
+          "$ref": "AMZN00000026"
+         },
+         "subViews": [
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000035",
+           "_parent": {
+            "$ref": "AMZN00000034"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000036",
+           "_parent": {
+            "$ref": "AMZN00000034"
+           },
+           "visible": true,
+           "font": "Arial;13;1",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": "Tienda"
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000037",
+           "_parent": {
+            "$ref": "AMZN00000034"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000038",
+           "_parent": {
+            "$ref": "AMZN00000034"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0",
+         "stereotypeLabel": {
+          "$ref": "AMZN00000035"
+         },
+         "nameLabel": {
+          "$ref": "AMZN00000036"
+         },
+         "namespaceLabel": {
+          "$ref": "AMZN00000037"
+         },
+         "propertyLabel": {
+          "$ref": "AMZN00000038"
+         }
+        },
+        {
+         "_type": "UMLAttributeCompartmentView",
+         "_id": "AMZN00000039",
+         "_parent": {
+          "$ref": "AMZN00000033"
+         },
+         "model": {
+          "$ref": "AMZN00000026"
+         },
+         "subViews": [
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000040",
+           "_parent": {
+            "$ref": "AMZN00000039"
+           },
+           "model": {
+            "$ref": "AMZN00000027"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 180,
+           "height": 13,
+           "text": "-id: int",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000041",
+           "_parent": {
+            "$ref": "AMZN00000039"
+           },
+           "model": {
+            "$ref": "AMZN00000028"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 180,
+           "height": 13,
+           "text": "-nombre: String",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000042",
+           "_parent": {
+            "$ref": "AMZN00000039"
+           },
+           "model": {
+            "$ref": "AMZN00000029"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 180,
+           "height": 13,
+           "text": "-precio: double",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000043",
+           "_parent": {
+            "$ref": "AMZN00000039"
+           },
+           "model": {
+            "$ref": "AMZN00000030"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 180,
+           "height": 13,
+           "text": "-lugar: String",
+           "horizontalAlignment": 0
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLOperationCompartmentView",
+         "_id": "AMZN00000044",
+         "_parent": {
+          "$ref": "AMZN00000033"
+         },
+         "model": {
+          "$ref": "AMZN00000026"
+         },
+         "subViews": [
+          {
+           "_type": "UMLOperationView",
+           "_id": "AMZN00000045",
+           "_parent": {
+            "$ref": "AMZN00000044"
+           },
+           "model": {
+            "$ref": "AMZN00000031"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 180,
+           "height": 13,
+           "text": "+comprar(): void",
+           "horizontalAlignment": 0
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLReceptionCompartmentView",
+         "_id": "AMZN00000046",
+         "_parent": {
+          "$ref": "AMZN00000033"
+         },
+         "model": {
+          "$ref": "AMZN00000026"
+         },
+         "subViews": [],
+         "visible": false,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLTemplateParameterCompartmentView",
+         "_id": "AMZN00000047",
+         "_parent": {
+          "$ref": "AMZN00000033"
+         },
+         "model": {
+          "$ref": "AMZN00000026"
+         },
+         "subViews": [],
+         "visible": false,
+         "font": "Arial;13;0"
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 280,
+       "top": 60,
+       "width": 190,
+       "height": 130,
+       "nameCompartment": {
+        "$ref": "AMZN00000034"
+       },
+       "attributeCompartment": {
+        "$ref": "AMZN00000039"
+       },
+       "operationCompartment": {
+        "$ref": "AMZN00000044"
+       },
+       "receptionCompartment": {
+        "$ref": "AMZN00000046"
+       },
+       "templateParameterCompartment": {
+        "$ref": "AMZN00000047"
+       }
+      }
+     ]
+    },
+    {
+     "_type": "UMLClass",
+     "_id": "AMZN00000004",
+     "_parent": {
+      "$ref": "AMZN00000002"
+     },
+     "name": "Carrito",
+     "attributes": [
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000005",
+       "_parent": {
+        "$ref": "AMZN00000004"
+       },
+       "name": "id",
+       "type": "int",
+       "visibility": "private"
+      },
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000006",
+       "_parent": {
+        "$ref": "AMZN00000004"
+       },
+       "name": "nombre",
+       "type": "String",
+       "visibility": "private"
+      },
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000007",
+       "_parent": {
+        "$ref": "AMZN00000004"
+       },
+       "name": "precio",
+       "type": "double",
+       "visibility": "private"
+      },
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000008",
+       "_parent": {
+        "$ref": "AMZN00000004"
+       },
+       "name": "lugar",
+       "type": "String",
+       "visibility": "private"
+      }
+     ],
+     "operations": [
+      {
+       "_type": "UMLOperation",
+       "_id": "AMZN00000009",
+       "_parent": {
+        "$ref": "AMZN00000004"
+       },
+       "name": "almacenar",
+       "visibility": "public",
+       "parameters": [
+        {
+         "_type": "UMLParameter",
+         "_id": "AMZN00000010",
+         "_parent": {
+          "$ref": "AMZN00000009"
+         },
+         "type": "void",
+         "direction": "return"
+        }
+       ]
+      }
+     ],
+     "ownedElements": []
+    },
+    {
+     "_type": "UMLClass",
+     "_id": "AMZN00000026",
+     "_parent": {
+      "$ref": "AMZN00000002"
+     },
+     "name": "Tienda",
+     "attributes": [
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000027",
+       "_parent": {
+        "$ref": "AMZN00000026"
+       },
+       "name": "id",
+       "type": "int",
+       "visibility": "private"
+      },
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000028",
+       "_parent": {
+        "$ref": "AMZN00000026"
+       },
+       "name": "nombre",
+       "type": "String",
+       "visibility": "private"
+      },
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000029",
+       "_parent": {
+        "$ref": "AMZN00000026"
+       },
+       "name": "precio",
+       "type": "double",
+       "visibility": "private"
+      },
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000030",
+       "_parent": {
+        "$ref": "AMZN00000026"
+       },
+       "name": "lugar",
+       "type": "String",
+       "visibility": "private"
+      }
+     ],
+     "operations": [
+      {
+       "_type": "UMLOperation",
+       "_id": "AMZN00000031",
+       "_parent": {
+        "$ref": "AMZN00000026"
+       },
+       "name": "comprar",
+       "visibility": "public",
+       "parameters": [
+        {
+         "_type": "UMLParameter",
+         "_id": "AMZN00000032",
+         "_parent": {
+          "$ref": "AMZN00000031"
+         },
+         "type": "void",
+         "direction": "return"
+        }
+       ]
+      }
+     ],
+     "ownedElements": []
+    },
+    {
+     "_type": "UMLObjectDiagram",
+     "_id": "AMZN00000107",
+     "_parent": {
+      "$ref": "AMZN00000002"
+     },
+     "name": "Objetos Carrito",
+     "defaultDiagram": false,
+     "ownedViews": [
+      {
+       "_type": "UMLObjectView",
+       "_id": "AMZN00000113",
+       "_parent": {
+        "$ref": "AMZN00000107"
+       },
+       "model": {
+        "$ref": "AMZN00000108"
+       },
+       "subViews": [
+        {
+         "_type": "UMLNameCompartmentView",
+         "_id": "AMZN00000114",
+         "_parent": {
+          "$ref": "AMZN00000113"
+         },
+         "model": {
+          "$ref": "AMZN00000108"
+         },
+         "subViews": [
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000115",
+           "_parent": {
+            "$ref": "AMZN00000114"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000116",
+           "_parent": {
+            "$ref": "AMZN00000114"
+           },
+           "visible": true,
+           "font": "Arial;13;1",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": "saco: Carrito",
+           "underline": true
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000117",
+           "_parent": {
+            "$ref": "AMZN00000114"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000118",
+           "_parent": {
+            "$ref": "AMZN00000114"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0",
+         "stereotypeLabel": {
+          "$ref": "AMZN00000115"
+         },
+         "nameLabel": {
+          "$ref": "AMZN00000116"
+         },
+         "namespaceLabel": {
+          "$ref": "AMZN00000117"
+         },
+         "propertyLabel": {
+          "$ref": "AMZN00000118"
+         }
+        },
+        {
+         "_type": "UMLSlotCompartmentView",
+         "_id": "AMZN00000119",
+         "_parent": {
+          "$ref": "AMZN00000113"
+         },
+         "model": {
+          "$ref": "AMZN00000108"
+         },
+         "subViews": [
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000120",
+           "_parent": {
+            "$ref": "AMZN00000119"
+           },
+           "model": {
+            "$ref": "AMZN00000109"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "id = 12",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000121",
+           "_parent": {
+            "$ref": "AMZN00000119"
+           },
+           "model": {
+            "$ref": "AMZN00000110"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "nombre = \"adidas\"",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000122",
+           "_parent": {
+            "$ref": "AMZN00000119"
+           },
+           "model": {
+            "$ref": "AMZN00000111"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "precio = 2.75",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000123",
+           "_parent": {
+            "$ref": "AMZN00000119"
+           },
+           "model": {
+            "$ref": "AMZN00000112"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "lugar = \"Amazon\"",
+           "horizontalAlignment": 0
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0"
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 40,
+       "top": 40,
+       "width": 200,
+       "height": 120,
+       "nameCompartment": {
+        "$ref": "AMZN00000114"
+       },
+       "slotCompartment": {
+        "$ref": "AMZN00000119"
+       }
+      },
+      {
+       "_type": "UMLObjectView",
+       "_id": "AMZN00000129",
+       "_parent": {
+        "$ref": "AMZN00000107"
+       },
+       "model": {
+        "$ref": "AMZN00000124"
+       },
+       "subViews": [
+        {
+         "_type": "UMLNameCompartmentView",
+         "_id": "AMZN00000130",
+         "_parent": {
+          "$ref": "AMZN00000129"
+         },
+         "model": {
+          "$ref": "AMZN00000124"
+         },
+         "subViews": [
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000131",
+           "_parent": {
+            "$ref": "AMZN00000130"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000132",
+           "_parent": {
+            "$ref": "AMZN00000130"
+           },
+           "visible": true,
+           "font": "Arial;13;1",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": "manilla: Carrito",
+           "underline": true
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000133",
+           "_parent": {
+            "$ref": "AMZN00000130"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000134",
+           "_parent": {
+            "$ref": "AMZN00000130"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0",
+         "stereotypeLabel": {
+          "$ref": "AMZN00000131"
+         },
+         "nameLabel": {
+          "$ref": "AMZN00000132"
+         },
+         "namespaceLabel": {
+          "$ref": "AMZN00000133"
+         },
+         "propertyLabel": {
+          "$ref": "AMZN00000134"
+         }
+        },
+        {
+         "_type": "UMLSlotCompartmentView",
+         "_id": "AMZN00000135",
+         "_parent": {
+          "$ref": "AMZN00000129"
+         },
+         "model": {
+          "$ref": "AMZN00000124"
+         },
+         "subViews": [
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000136",
+           "_parent": {
+            "$ref": "AMZN00000135"
+           },
+           "model": {
+            "$ref": "AMZN00000125"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "id = 13",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000137",
+           "_parent": {
+            "$ref": "AMZN00000135"
+           },
+           "model": {
+            "$ref": "AMZN00000126"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "nombre = \"luna\"",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000138",
+           "_parent": {
+            "$ref": "AMZN00000135"
+           },
+           "model": {
+            "$ref": "AMZN00000127"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "precio = 1.00",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000139",
+           "_parent": {
+            "$ref": "AMZN00000135"
+           },
+           "model": {
+            "$ref": "AMZN00000128"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "lugar = \"Amazon\"",
+           "horizontalAlignment": 0
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0"
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 280,
+       "top": 40,
+       "width": 200,
+       "height": 120,
+       "nameCompartment": {
+        "$ref": "AMZN00000130"
+       },
+       "slotCompartment": {
+        "$ref": "AMZN00000135"
+       }
+      },
+      {
+       "_type": "UMLObjectView",
+       "_id": "AMZN00000145",
+       "_parent": {
+        "$ref": "AMZN00000107"
+       },
+       "model": {
+        "$ref": "AMZN00000140"
+       },
+       "subViews": [
+        {
+         "_type": "UMLNameCompartmentView",
+         "_id": "AMZN00000146",
+         "_parent": {
+          "$ref": "AMZN00000145"
+         },
+         "model": {
+          "$ref": "AMZN00000140"
+         },
+         "subViews": [
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000147",
+           "_parent": {
+            "$ref": "AMZN00000146"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000148",
+           "_parent": {
+            "$ref": "AMZN00000146"
+           },
+           "visible": true,
+           "font": "Arial;13;1",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": "freno: Carrito",
+           "underline": true
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000149",
+           "_parent": {
+            "$ref": "AMZN00000146"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000150",
+           "_parent": {
+            "$ref": "AMZN00000146"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0",
+         "stereotypeLabel": {
+          "$ref": "AMZN00000147"
+         },
+         "nameLabel": {
+          "$ref": "AMZN00000148"
+         },
+         "namespaceLabel": {
+          "$ref": "AMZN00000149"
+         },
+         "propertyLabel": {
+          "$ref": "AMZN00000150"
+         }
+        },
+        {
+         "_type": "UMLSlotCompartmentView",
+         "_id": "AMZN00000151",
+         "_parent": {
+          "$ref": "AMZN00000145"
+         },
+         "model": {
+          "$ref": "AMZN00000140"
+         },
+         "subViews": [
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000152",
+           "_parent": {
+            "$ref": "AMZN00000151"
+           },
+           "model": {
+            "$ref": "AMZN00000141"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "id = 12",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000153",
+           "_parent": {
+            "$ref": "AMZN00000151"
+           },
+           "model": {
+            "$ref": "AMZN00000142"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "nombre = \"mitsubishi\"",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000154",
+           "_parent": {
+            "$ref": "AMZN00000151"
+           },
+           "model": {
+            "$ref": "AMZN00000143"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "precio = 75.00",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000155",
+           "_parent": {
+            "$ref": "AMZN00000151"
+           },
+           "model": {
+            "$ref": "AMZN00000144"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "lugar = \"Amazon\"",
+           "horizontalAlignment": 0
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0"
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 520,
+       "top": 40,
+       "width": 200,
+       "height": 120,
+       "nameCompartment": {
+        "$ref": "AMZN00000146"
+       },
+       "slotCompartment": {
+        "$ref": "AMZN00000151"
+       }
+      },
+      {
+       "_type": "UMLObjectView",
+       "_id": "AMZN00000161",
+       "_parent": {
+        "$ref": "AMZN00000107"
+       },
+       "model": {
+        "$ref": "AMZN00000156"
+       },
+       "subViews": [
+        {
+         "_type": "UMLNameCompartmentView",
+         "_id": "AMZN00000162",
+         "_parent": {
+          "$ref": "AMZN00000161"
+         },
+         "model": {
+          "$ref": "AMZN00000156"
+         },
+         "subViews": [
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000163",
+           "_parent": {
+            "$ref": "AMZN00000162"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000164",
+           "_parent": {
+            "$ref": "AMZN00000162"
+           },
+           "visible": true,
+           "font": "Arial;13;1",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": "peluca: Carrito",
+           "underline": true
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000165",
+           "_parent": {
+            "$ref": "AMZN00000162"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000166",
+           "_parent": {
+            "$ref": "AMZN00000162"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0",
+         "stereotypeLabel": {
+          "$ref": "AMZN00000163"
+         },
+         "nameLabel": {
+          "$ref": "AMZN00000164"
+         },
+         "namespaceLabel": {
+          "$ref": "AMZN00000165"
+         },
+         "propertyLabel": {
+          "$ref": "AMZN00000166"
+         }
+        },
+        {
+         "_type": "UMLSlotCompartmentView",
+         "_id": "AMZN00000167",
+         "_parent": {
+          "$ref": "AMZN00000161"
+         },
+         "model": {
+          "$ref": "AMZN00000156"
+         },
+         "subViews": [
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000168",
+           "_parent": {
+            "$ref": "AMZN00000167"
+           },
+           "model": {
+            "$ref": "AMZN00000157"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "id = 13",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000169",
+           "_parent": {
+            "$ref": "AMZN00000167"
+           },
+           "model": {
+            "$ref": "AMZN00000158"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "nombre = \"amarilla\"",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000170",
+           "_parent": {
+            "$ref": "AMZN00000167"
+           },
+           "model": {
+            "$ref": "AMZN00000159"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "precio = 3.00",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLSlotView",
+           "_id": "AMZN00000171",
+           "_parent": {
+            "$ref": "AMZN00000167"
+           },
+           "model": {
+            "$ref": "AMZN00000160"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "lugar = \"Amazon\"",
+           "horizontalAlignment": 0
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0"
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 760,
+       "top": 40,
+       "width": 200,
+       "height": 120,
+       "nameCompartment": {
+        "$ref": "AMZN00000162"
+       },
+       "slotCompartment": {
+        "$ref": "AMZN00000167"
+       }
+      }
+     ]
+    },
+    {
+     "_type": "UMLObject",
+     "_id": "AMZN00000108",
+     "_parent": {
+      "$ref": "AMZN00000002"
+     },
+     "name": "saco",
+     "classifier": {
+      "$ref": "AMZN00000004"
+     },
+     "slots": [
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000109",
+       "_parent": {
+        "$ref": "AMZN00000108"
+       },
+       "name": "id",
+       "type": "int",
+       "value": "12"
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000110",
+       "_parent": {
+        "$ref": "AMZN00000108"
+       },
+       "name": "nombre",
+       "type": "String",
+       "value": "\"adidas\""
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000111",
+       "_parent": {
+        "$ref": "AMZN00000108"
+       },
+       "name": "precio",
+       "type": "double",
+       "value": "2.75"
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000112",
+       "_parent": {
+        "$ref": "AMZN00000108"
+       },
+       "name": "lugar",
+       "type": "String",
+       "value": "\"Amazon\""
+      }
+     ]
+    },
+    {
+     "_type": "UMLObject",
+     "_id": "AMZN00000124",
+     "_parent": {
+      "$ref": "AMZN00000002"
+     },
+     "name": "manilla",
+     "classifier": {
+      "$ref": "AMZN00000004"
+     },
+     "slots": [
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000125",
+       "_parent": {
+        "$ref": "AMZN00000124"
+       },
+       "name": "id",
+       "type": "int",
+       "value": "13"
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000126",
+       "_parent": {
+        "$ref": "AMZN00000124"
+       },
+       "name": "nombre",
+       "type": "String",
+       "value": "\"luna\""
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000127",
+       "_parent": {
+        "$ref": "AMZN00000124"
+       },
+       "name": "precio",
+       "type": "double",
+       "value": "1.00"
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000128",
+       "_parent": {
+        "$ref": "AMZN00000124"
+       },
+       "name": "lugar",
+       "type": "String",
+       "value": "\"Amazon\""
+      }
+     ]
+    },
+    {
+     "_type": "UMLObject",
+     "_id": "AMZN00000140",
+     "_parent": {
+      "$ref": "AMZN00000002"
+     },
+     "name": "freno",
+     "classifier": {
+      "$ref": "AMZN00000004"
+     },
+     "slots": [
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000141",
+       "_parent": {
+        "$ref": "AMZN00000140"
+       },
+       "name": "id",
+       "type": "int",
+       "value": "12"
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000142",
+       "_parent": {
+        "$ref": "AMZN00000140"
+       },
+       "name": "nombre",
+       "type": "String",
+       "value": "\"mitsubishi\""
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000143",
+       "_parent": {
+        "$ref": "AMZN00000140"
+       },
+       "name": "precio",
+       "type": "double",
+       "value": "75.00"
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000144",
+       "_parent": {
+        "$ref": "AMZN00000140"
+       },
+       "name": "lugar",
+       "type": "String",
+       "value": "\"Amazon\""
+      }
+     ]
+    },
+    {
+     "_type": "UMLObject",
+     "_id": "AMZN00000156",
+     "_parent": {
+      "$ref": "AMZN00000002"
+     },
+     "name": "peluca",
+     "classifier": {
+      "$ref": "AMZN00000004"
+     },
+     "slots": [
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000157",
+       "_parent": {
+        "$ref": "AMZN00000156"
+       },
+       "name": "id",
+       "type": "int",
+       "value": "13"
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000158",
+       "_parent": {
+        "$ref": "AMZN00000156"
+       },
+       "name": "nombre",
+       "type": "String",
+       "value": "\"amarilla\""
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000159",
+       "_parent": {
+        "$ref": "AMZN00000156"
+       },
+       "name": "precio",
+       "type": "double",
+       "value": "3.00"
+      },
+      {
+       "_type": "UMLSlot",
+       "_id": "AMZN00000160",
+       "_parent": {
+        "$ref": "AMZN00000156"
+       },
+       "name": "lugar",
+       "type": "String",
+       "value": "\"Amazon\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "UMLModel",
+   "_id": "AMZN00000048",
+   "_parent": {
+    "$ref": "AMZN00000001"
+   },
+   "name": "Jerarquia",
+   "ownedElements": [
+    {
+     "_type": "UMLClassDiagram",
+     "_id": "AMZN00000049",
+     "_parent": {
+      "$ref": "AMZN00000048"
+     },
+     "name": "Clases jerarquicas",
+     "defaultDiagram": false,
+     "ownedViews": [
+      {
+       "_type": "UMLClassView",
+       "_id": "AMZN00000055",
+       "_parent": {
+        "$ref": "AMZN00000049"
+       },
+       "model": {
+        "$ref": "AMZN00000050"
+       },
+       "subViews": [
+        {
+         "_type": "UMLNameCompartmentView",
+         "_id": "AMZN00000056",
+         "_parent": {
+          "$ref": "AMZN00000055"
+         },
+         "model": {
+          "$ref": "AMZN00000050"
+         },
+         "subViews": [
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000057",
+           "_parent": {
+            "$ref": "AMZN00000056"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000058",
+           "_parent": {
+            "$ref": "AMZN00000056"
+           },
+           "visible": true,
+           "font": "Arial;13;1",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": "Producto"
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000059",
+           "_parent": {
+            "$ref": "AMZN00000056"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000060",
+           "_parent": {
+            "$ref": "AMZN00000056"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0",
+         "stereotypeLabel": {
+          "$ref": "AMZN00000057"
+         },
+         "nameLabel": {
+          "$ref": "AMZN00000058"
+         },
+         "namespaceLabel": {
+          "$ref": "AMZN00000059"
+         },
+         "propertyLabel": {
+          "$ref": "AMZN00000060"
+         }
+        },
+        {
+         "_type": "UMLAttributeCompartmentView",
+         "_id": "AMZN00000061",
+         "_parent": {
+          "$ref": "AMZN00000055"
+         },
+         "model": {
+          "$ref": "AMZN00000050"
+         },
+         "subViews": [
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000062",
+           "_parent": {
+            "$ref": "AMZN00000061"
+           },
+           "model": {
+            "$ref": "AMZN00000051"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "-id: int",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000063",
+           "_parent": {
+            "$ref": "AMZN00000061"
+           },
+           "model": {
+            "$ref": "AMZN00000052"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "-nombre: String",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000064",
+           "_parent": {
+            "$ref": "AMZN00000061"
+           },
+           "model": {
+            "$ref": "AMZN00000053"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "-precio: double",
+           "horizontalAlignment": 0
+          },
+          {
+           "_type": "UMLAttributeView",
+           "_id": "AMZN00000065",
+           "_parent": {
+            "$ref": "AMZN00000061"
+           },
+           "model": {
+            "$ref": "AMZN00000054"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 190,
+           "height": 13,
+           "text": "-lugar: String",
+           "horizontalAlignment": 0
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLOperationCompartmentView",
+         "_id": "AMZN00000066",
+         "_parent": {
+          "$ref": "AMZN00000055"
+         },
+         "model": {
+          "$ref": "AMZN00000050"
+         },
+         "subViews": [],
+         "visible": true,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLReceptionCompartmentView",
+         "_id": "AMZN00000067",
+         "_parent": {
+          "$ref": "AMZN00000055"
+         },
+         "model": {
+          "$ref": "AMZN00000050"
+         },
+         "subViews": [],
+         "visible": false,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLTemplateParameterCompartmentView",
+         "_id": "AMZN00000068",
+         "_parent": {
+          "$ref": "AMZN00000055"
+         },
+         "model": {
+          "$ref": "AMZN00000050"
+         },
+         "subViews": [],
+         "visible": false,
+         "font": "Arial;13;0"
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 150,
+       "top": 40,
+       "width": 200,
+       "height": 130,
+       "nameCompartment": {
+        "$ref": "AMZN00000056"
+       },
+       "attributeCompartment": {
+        "$ref": "AMZN00000061"
+       },
+       "operationCompartment": {
+        "$ref": "AMZN00000066"
+       },
+       "receptionCompartment": {
+        "$ref": "AMZN00000067"
+       },
+       "templateParameterCompartment": {
+        "$ref": "AMZN00000068"
+       }
+      },
+      {
+       "_type": "UMLClassView",
+       "_id": "AMZN00000072",
+       "_parent": {
+        "$ref": "AMZN00000049"
+       },
+       "model": {
+        "$ref": "AMZN00000069"
+       },
+       "subViews": [
+        {
+         "_type": "UMLNameCompartmentView",
+         "_id": "AMZN00000073",
+         "_parent": {
+          "$ref": "AMZN00000072"
+         },
+         "model": {
+          "$ref": "AMZN00000069"
+         },
+         "subViews": [
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000074",
+           "_parent": {
+            "$ref": "AMZN00000073"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000075",
+           "_parent": {
+            "$ref": "AMZN00000073"
+           },
+           "visible": true,
+           "font": "Arial;13;1",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": "Carrito"
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000076",
+           "_parent": {
+            "$ref": "AMZN00000073"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000077",
+           "_parent": {
+            "$ref": "AMZN00000073"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0",
+         "stereotypeLabel": {
+          "$ref": "AMZN00000074"
+         },
+         "nameLabel": {
+          "$ref": "AMZN00000075"
+         },
+         "namespaceLabel": {
+          "$ref": "AMZN00000076"
+         },
+         "propertyLabel": {
+          "$ref": "AMZN00000077"
+         }
+        },
+        {
+         "_type": "UMLAttributeCompartmentView",
+         "_id": "AMZN00000078",
+         "_parent": {
+          "$ref": "AMZN00000072"
+         },
+         "model": {
+          "$ref": "AMZN00000069"
+         },
+         "subViews": [],
+         "visible": true,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLOperationCompartmentView",
+         "_id": "AMZN00000079",
+         "_parent": {
+          "$ref": "AMZN00000072"
+         },
+         "model": {
+          "$ref": "AMZN00000069"
+         },
+         "subViews": [
+          {
+           "_type": "UMLOperationView",
+           "_id": "AMZN00000080",
+           "_parent": {
+            "$ref": "AMZN00000079"
+           },
+           "model": {
+            "$ref": "AMZN00000070"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 170,
+           "height": 13,
+           "text": "+almacenar(): void",
+           "horizontalAlignment": 0
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLReceptionCompartmentView",
+         "_id": "AMZN00000081",
+         "_parent": {
+          "$ref": "AMZN00000072"
+         },
+         "model": {
+          "$ref": "AMZN00000069"
+         },
+         "subViews": [],
+         "visible": false,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLTemplateParameterCompartmentView",
+         "_id": "AMZN00000082",
+         "_parent": {
+          "$ref": "AMZN00000072"
+         },
+         "model": {
+          "$ref": "AMZN00000069"
+         },
+         "subViews": [],
+         "visible": false,
+         "font": "Arial;13;0"
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 40,
+       "top": 300,
+       "width": 180,
+       "height": 70,
+       "nameCompartment": {
+        "$ref": "AMZN00000073"
+       },
+       "attributeCompartment": {
+        "$ref": "AMZN00000078"
+       },
+       "operationCompartment": {
+        "$ref": "AMZN00000079"
+       },
+       "receptionCompartment": {
+        "$ref": "AMZN00000081"
+       },
+       "templateParameterCompartment": {
+        "$ref": "AMZN00000082"
+       }
+      },
+      {
+       "_type": "UMLGeneralizationView",
+       "_id": "AMZN00000084",
+       "_parent": {
+        "$ref": "AMZN00000049"
+       },
+       "model": {
+        "$ref": "AMZN00000083"
+       },
+       "subViews": [
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AMZN00000085",
+         "_parent": {
+          "$ref": "AMZN00000084"
+         },
+         "model": {
+          "$ref": "AMZN00000083"
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 0,
+         "top": 0,
+         "width": 0,
+         "height": 13,
+         "hostEdge": {
+          "$ref": "AMZN00000084"
+         },
+         "edgePosition": 1,
+         "alpha": 1.57,
+         "distance": 15
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AMZN00000086",
+         "_parent": {
+          "$ref": "AMZN00000084"
+         },
+         "model": {
+          "$ref": "AMZN00000083"
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 0,
+         "top": 0,
+         "width": 0,
+         "height": 13,
+         "hostEdge": {
+          "$ref": "AMZN00000084"
+         },
+         "edgePosition": 1,
+         "alpha": 1.57,
+         "distance": 30
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AMZN00000087",
+         "_parent": {
+          "$ref": "AMZN00000084"
+         },
+         "model": {
+          "$ref": "AMZN00000083"
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 0,
+         "top": 0,
+         "width": 0,
+         "height": 13,
+         "hostEdge": {
+          "$ref": "AMZN00000084"
+         },
+         "edgePosition": 1,
+         "alpha": 1.57,
+         "distance": 15
+        }
+       ],
+       "font": "Arial;13;0",
+       "head": {
+        "$ref": "AMZN00000055"
+       },
+       "tail": {
+        "$ref": "AMZN00000072"
+       },
+       "lineStyle": 1,
+       "points": "130:300;130:240;250:240;250:170",
+       "nameLabel": {
+        "$ref": "AMZN00000085"
+       },
+       "stereotypeLabel": {
+        "$ref": "AMZN00000086"
+       },
+       "propertyLabel": {
+        "$ref": "AMZN00000087"
+       }
+      },
+      {
+       "_type": "UMLClassView",
+       "_id": "AMZN00000091",
+       "_parent": {
+        "$ref": "AMZN00000049"
+       },
+       "model": {
+        "$ref": "AMZN00000088"
+       },
+       "subViews": [
+        {
+         "_type": "UMLNameCompartmentView",
+         "_id": "AMZN00000092",
+         "_parent": {
+          "$ref": "AMZN00000091"
+         },
+         "model": {
+          "$ref": "AMZN00000088"
+         },
+         "subViews": [
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000093",
+           "_parent": {
+            "$ref": "AMZN00000092"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000094",
+           "_parent": {
+            "$ref": "AMZN00000092"
+           },
+           "visible": true,
+           "font": "Arial;13;1",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": "Tienda"
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000095",
+           "_parent": {
+            "$ref": "AMZN00000092"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          },
+          {
+           "_type": "LabelView",
+           "_id": "AMZN00000096",
+           "_parent": {
+            "$ref": "AMZN00000092"
+           },
+           "visible": false,
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 100,
+           "height": 13,
+           "text": ""
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0",
+         "stereotypeLabel": {
+          "$ref": "AMZN00000093"
+         },
+         "nameLabel": {
+          "$ref": "AMZN00000094"
+         },
+         "namespaceLabel": {
+          "$ref": "AMZN00000095"
+         },
+         "propertyLabel": {
+          "$ref": "AMZN00000096"
+         }
+        },
+        {
+         "_type": "UMLAttributeCompartmentView",
+         "_id": "AMZN00000097",
+         "_parent": {
+          "$ref": "AMZN00000091"
+         },
+         "model": {
+          "$ref": "AMZN00000088"
+         },
+         "subViews": [],
+         "visible": true,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLOperationCompartmentView",
+         "_id": "AMZN00000098",
+         "_parent": {
+          "$ref": "AMZN00000091"
+         },
+         "model": {
+          "$ref": "AMZN00000088"
+         },
+         "subViews": [
+          {
+           "_type": "UMLOperationView",
+           "_id": "AMZN00000099",
+           "_parent": {
+            "$ref": "AMZN00000098"
+           },
+           "model": {
+            "$ref": "AMZN00000089"
+           },
+           "font": "Arial;13;0",
+           "left": 0,
+           "top": 0,
+           "width": 170,
+           "height": 13,
+           "text": "+comprar(): void",
+           "horizontalAlignment": 0
+          }
+         ],
+         "visible": true,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLReceptionCompartmentView",
+         "_id": "AMZN00000100",
+         "_parent": {
+          "$ref": "AMZN00000091"
+         },
+         "model": {
+          "$ref": "AMZN00000088"
+         },
+         "subViews": [],
+         "visible": false,
+         "font": "Arial;13;0"
+        },
+        {
+         "_type": "UMLTemplateParameterCompartmentView",
+         "_id": "AMZN00000101",
+         "_parent": {
+          "$ref": "AMZN00000091"
+         },
+         "model": {
+          "$ref": "AMZN00000088"
+         },
+         "subViews": [],
+         "visible": false,
+         "font": "Arial;13;0"
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 280,
+       "top": 300,
+       "width": 180,
+       "height": 70,
+       "nameCompartment": {
+        "$ref": "AMZN00000092"
+       },
+       "attributeCompartment": {
+        "$ref": "AMZN00000097"
+       },
+       "operationCompartment": {
+        "$ref": "AMZN00000098"
+       },
+       "receptionCompartment": {
+        "$ref": "AMZN00000100"
+       },
+       "templateParameterCompartment": {
+        "$ref": "AMZN00000101"
+       }
+      },
+      {
+       "_type": "UMLGeneralizationView",
+       "_id": "AMZN00000103",
+       "_parent": {
+        "$ref": "AMZN00000049"
+       },
+       "model": {
+        "$ref": "AMZN00000102"
+       },
+       "subViews": [
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AMZN00000104",
+         "_parent": {
+          "$ref": "AMZN00000103"
+         },
+         "model": {
+          "$ref": "AMZN00000102"
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 0,
+         "top": 0,
+         "width": 0,
+         "height": 13,
+         "hostEdge": {
+          "$ref": "AMZN00000103"
+         },
+         "edgePosition": 1,
+         "alpha": 1.57,
+         "distance": 15
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AMZN00000105",
+         "_parent": {
+          "$ref": "AMZN00000103"
+         },
+         "model": {
+          "$ref": "AMZN00000102"
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 0,
+         "top": 0,
+         "width": 0,
+         "height": 13,
+         "hostEdge": {
+          "$ref": "AMZN00000103"
+         },
+         "edgePosition": 1,
+         "alpha": 1.57,
+         "distance": 30
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AMZN00000106",
+         "_parent": {
+          "$ref": "AMZN00000103"
+         },
+         "model": {
+          "$ref": "AMZN00000102"
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 0,
+         "top": 0,
+         "width": 0,
+         "height": 13,
+         "hostEdge": {
+          "$ref": "AMZN00000103"
+         },
+         "edgePosition": 1,
+         "alpha": 1.57,
+         "distance": 15
+        }
+       ],
+       "font": "Arial;13;0",
+       "head": {
+        "$ref": "AMZN00000055"
+       },
+       "tail": {
+        "$ref": "AMZN00000091"
+       },
+       "lineStyle": 1,
+       "points": "370:300;370:240;250:240;250:170",
+       "nameLabel": {
+        "$ref": "AMZN00000104"
+       },
+       "stereotypeLabel": {
+        "$ref": "AMZN00000105"
+       },
+       "propertyLabel": {
+        "$ref": "AMZN00000106"
+       }
+      }
+     ]
+    },
+    {
+     "_type": "UMLClass",
+     "_id": "AMZN00000050",
+     "_parent": {
+      "$ref": "AMZN00000048"
+     },
+     "name": "Producto",
+     "attributes": [
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000051",
+       "_parent": {
+        "$ref": "AMZN00000050"
+       },
+       "name": "id",
+       "type": "int",
+       "visibility": "private"
+      },
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000052",
+       "_parent": {
+        "$ref": "AMZN00000050"
+       },
+       "name": "nombre",
+       "type": "String",
+       "visibility": "private"
+      },
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000053",
+       "_parent": {
+        "$ref": "AMZN00000050"
+       },
+       "name": "precio",
+       "type": "double",
+       "visibility": "private"
+      },
+      {
+       "_type": "UMLAttribute",
+       "_id": "AMZN00000054",
+       "_parent": {
+        "$ref": "AMZN00000050"
+       },
+       "name": "lugar",
+       "type": "String",
+       "visibility": "private"
+      }
+     ],
+     "operations": [],
+     "ownedElements": []
+    },
+    {
+     "_type": "UMLClass",
+     "_id": "AMZN00000069",
+     "_parent": {
+      "$ref": "AMZN00000048"
+     },
+     "name": "Carrito",
+     "attributes": [],
+     "operations": [
+      {
+       "_type": "UMLOperation",
+       "_id": "AMZN00000070",
+       "_parent": {
+        "$ref": "AMZN00000069"
+       },
+       "name": "almacenar",
+       "visibility": "public",
+       "parameters": [
+        {
+         "_type": "UMLParameter",
+         "_id": "AMZN00000071",
+         "_parent": {
+          "$ref": "AMZN00000070"
+         },
+         "type": "void",
+         "direction": "return"
+        }
+       ]
+      }
+     ],
+     "ownedElements": [
+      {
+       "_type": "UMLGeneralization",
+       "_id": "AMZN00000083",
+       "_parent": {
+        "$ref": "AMZN00000069"
+       },
+       "source": {
+        "$ref": "AMZN00000069"
+       },
+       "target": {
+        "$ref": "AMZN00000050"
+       }
+      }
+     ]
+    },
+    {
+     "_type": "UMLClass",
+     "_id": "AMZN00000088",
+     "_parent": {
+      "$ref": "AMZN00000048"
+     },
+     "name": "Tienda",
+     "attributes": [],
+     "operations": [
+      {
+       "_type": "UMLOperation",
+       "_id": "AMZN00000089",
+       "_parent": {
+        "$ref": "AMZN00000088"
+       },
+       "name": "comprar",
+       "visibility": "public",
+       "parameters": [
+        {
+         "_type": "UMLParameter",
+         "_id": "AMZN00000090",
+         "_parent": {
+          "$ref": "AMZN00000089"
+         },
+         "type": "void",
+         "direction": "return"
+        }
+       ]
+      }
+     ],
+     "ownedElements": [
+      {
+       "_type": "UMLGeneralization",
+       "_id": "AMZN00000102",
+       "_parent": {
+        "$ref": "AMZN00000088"
+       },
+       "source": {
+        "$ref": "AMZN00000088"
+       },
+       "target": {
+        "$ref": "AMZN00000050"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
